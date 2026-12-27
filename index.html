@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#125f4d">
+  <meta name="description" content="Build a capstone research plan from six projects in AI ethics and philosophy. Compare methods, pilots and word budgets in English or Chinese.">
+  <title>Capstone Lab · Project explorer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='10' width='21' height='21' rx='8' fill='%23145344'/%3E%3Ccircle cx='21' cy='11' r='10' fill='%2382cc98'/%3E%3Ccircle cx='22' cy='22' r='8' fill='%23c8ec90'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap nav">
+    <div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>Capstone Lab</div>
+    <div class="nav-right">
+      <div class="languages" role="group" aria-label="Language" id="languages">
+        <button data-lang="en" lang="en" aria-pressed="true">EN</button>
+        <button data-lang="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+      </div>
+      <span class="vr"></span>
+      <button data-action="saved" id="favorites"></button>
+      <button class="icon" data-action="help" id="help"></button>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <div class="intro">
+      <div><h1 id="heading">Project explorer</h1><p id="intro">Combine research projects to plan a <b>17,000</b>-word capstone.</p></div>
+      <button class="outline" data-action="table" id="tableBtn"></button>
+    </div>
+    <div class="workspace">
+      <div class="left">
+        <div class="panel tablebox">
+          <div class="colhead grid">
+            <span><span id="projectCol"></span><em id="counter"></em></span>
+            <span id="outputCol"></span><span id="levelCol"></span><button class="text" data-action="clear" id="clear"></button>
+          </div>
+          <div id="projects"></div>
+        </div>
+        <div class="presets"><h2 id="presetsTitle"></h2><div id="presets"></div></div>
+        <button class="text" data-action="ideas" id="bank"></button>
+      </div>
+      <section id="live" class="panel" aria-label="Research plan"></section>
+    </div>
+    <noscript>Enable JavaScript to explore the plans. 请打开 JavaScript 查看方案。</noscript>
+  </main>
+  <dialog id="popup" aria-labelledby="dTitle">
+    <div class="modalbar"><h2 id="dTitle"></h2><button class="icon" data-action="close" id="close"></button></div>
+    <div id="inside"></div>
+  </dialog>
+  <div role="status" id="toast"></div>
+  <div id="liveMessage" aria-live="polite" class="sr"></div>
+  <button id="jump" data-action="jump"></button>
+  <script src="catalog.js"></script>
+  <script src="en.js"></script>
+  <script src="zh.js"></script>
+  <script src="studio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

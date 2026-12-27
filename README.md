@@ -1,10 +1,12 @@
 # Capstone Lab · 选题实验室
 
+**[Open Capstone Lab · 在线使用](https://jneelia.github.io/capstone-lab/)**
+
 A bilingual project explorer for AI ethics and philosophy. Choose a research question, compare methods and build a plan for a 17,000-word capstone.
 
 ## Explore
 
-Open [the project files](./index.html) by downloading the repository with **Code → Download ZIP**, extracting it and opening `index.html` in a browser. Keep the files together. No build step, accounts or external services are required.
+Use the live site in your browser without signing in. For offline use, choose **Code → Download ZIP**, extract the archive and open `index.html` alongside its supporting files.
 
 - Switch between English (default) and 简体中文 in the header.
 - Compare six projects, browse 33 ideas and explore 63 nonempty project combinations.
@@ -15,7 +17,9 @@ The interest ratings are examples. Research designs and budgets are provisional.
 
 ## 中文说明
 
-在 GitHub 选择 **Code → Download ZIP**，解压后用浏览器打开 `index.html`。请保留同一目录中的配套文件。网页默认显示英文，点右上角「中文」即可切换。
+[直接在线使用](https://jneelia.github.io/capstone-lab/)，无需下载或登录。网页默认显示英文，点击右上角「中文」即可切换。
+
+如需离线使用，在 GitHub 选择 **Code → Download ZIP**，解压后用浏览器打开 `index.html`，保留同一目录中的配套文件。
 
 从 6 个项目中选择感兴趣的方向，查看 63 种组合。单项、两项和三项都有单独撰写的方案，共 41 份。选择四项及以上时，可指定三项作为主研究。其余项目会成为补充分析。另有 33 个脑洞、示例评分和 17,000 词的写作预算。
 

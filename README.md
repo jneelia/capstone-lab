@@ -1,4 +1,4 @@
-# Capstone Lab · 选题实验室
+# MAAIES Capstone Lab · 选题实验室
 
 **[Open Capstone Lab · 在线使用](https://jneelia.github.io/capstone-lab/)**
 
